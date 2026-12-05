@@ -37,25 +37,25 @@ export class b202605 extends AoCPuzzle {
         let moreToDo = false;
         let line = this.lines[0];
         let ops: string[] = line.split(' ');
-        let frontier = new Set(['0']);
+        let frontier = new Set();
+        let newFrontier = new Set(['0']);
         let level = 0;
-        while (true) {
+        while (newFrontier.size) {
             level++;
             console.log(`Looking at #${level} button presses...`);
-            let newFrontier = new Set<string>();
+            let newFound = new Set<string>();
+            newFrontier.forEach(v => frontier.add(v));
 
-            for (let f of frontier) {
+            for (let f of newFrontier) {
                 //console.log(`... Modifying frontier value: ${f}`);
                 for (let op of ops) {
                     let result = this.apply(f, op)
                     //console.log(`...... using op: ${op}, made ${result}`);
-                    newFrontier.add(result);
+                    if (!frontier.has(result)) newFound.add(result);
                 }
             }
 
-            let frontierSize = frontier.size;
-            newFrontier.forEach(v => frontier.add(v));
-            if (frontier.size == frontierSize) break;
+            newFrontier = newFound;
         }
         if (!moreToDo) {
             let sum = 0;
