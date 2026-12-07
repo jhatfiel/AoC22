@@ -41,6 +41,7 @@
     "spark-md5": "^3.0.2",
     "terminal-kit": "^3.0.1",
     "tslib": "^2.3.0",
+    "z3-solver": "^5.5.0",
     "zone.js": "~0.13.0"
   },
   "devDependencies": {
