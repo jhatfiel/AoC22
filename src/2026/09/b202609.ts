@@ -172,7 +172,7 @@ export class b202609 extends AoCPuzzle {
                         console.log(`Found that ${x},${y} has to be ${valid[0]}, re-deducing`);
                         grid.grid[y][x] = valid[0];
                         grid.deduce();
-                        //grid.print();
+                        grid.print();
                     }
                 }
             }

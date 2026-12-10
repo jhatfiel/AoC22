@@ -80,3 +80,13 @@
 [ip-172-31-36-117.eu-] / 2026-12-09T13:33:05.562Z: [     39.24ms] Ran b202609 with ./data/2026/09/sampleLarge.txt resulting in 2663193
 [ip-172-31-36-117.eu-] / 2026-12-09T13:33:28.393Z: [  18086.32ms] Ran b202609 with ./data/2026/09/input.txt resulting in 8815062721
 [ip-172-31-36-117.eu-] / 2026-12-09T13:35:19.123Z: [  11967.40ms] Ran b202609 with ./data/2026/09/input.txt resulting in 8815062721
+[          ASUSLAPTOP] / 2026-12-09T16:42:42.240Z: [  11212.21ms] Ran b202609 with ./data/2026/09/input.txt resulting in 8815062721
+[          ASUSLAPTOP] / 2026-12-09T20:42:47.053Z: [     39.46ms] Ran a202609 with ./data/2026/09/input.txt resulting in 8203509161
+[          ASUSLAPTOP] / 2026-12-09T20:42:50.704Z: [     50.59ms] Ran a202609 with ./data/2026/09/input.txt resulting in 8203509161
+[          ASUSLAPTOP] / 2026-12-09T20:43:00.898Z: [   5329.34ms] Ran b202609 with ./data/2026/09/input.txt resulting in 8815062721
+[          ASUSLAPTOP] / 2026-12-09T20:43:23.962Z: [   7415.42ms] Ran b202609 with ./data/2026/09/input.txt resulting in 8815062721
+[          ASUSLAPTOP] / 2026-12-09T20:45:00.633Z: [      9.66ms] Ran b202609 with ./data/2026/09/sample.txt resulting in 662985
+[          ASUSLAPTOP] / 2026-12-09T20:51:24.181Z: [  16163.79ms] Ran b202609 with ./data/2026/09/input.txt resulting in 8815062721
+[          ASUSLAPTOP] / 2026-12-09T20:51:45.294Z: [   5790.38ms] Ran b202609 with ./data/2026/09/input.txt resulting in 8815062721
+[          ASUSLAPTOP] / 2026-12-09T20:55:33.798Z: [   7333.16ms] Ran b202609 with ./data/2026/09/input.txt resulting in 8815062721
+[          ASUSLAPTOP] / 2026-12-09T20:55:46.274Z: [   7348.76ms] Ran b202609 with ./data/2026/09/input.txt resulting in 8815062721
