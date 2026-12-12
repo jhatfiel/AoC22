@@ -9,7 +9,7 @@
       "runtimeVersion": "default",
       "program": "${workspaceFolder}/src/aoc.ts",
       "cwd": "${workspaceFolder}",
-      "runtimeArgs": ["--import", "tsx"],
+      "runtimeArgs": ["--enable-source-maps", "--import", "tsx"],
       "args": [
         "${fileBasenameNoExtension}",
         "${input:selectInputFileRemember}"
@@ -23,7 +23,7 @@
       "program": "${workspaceFolder}/src/aoc.ts",
       "cwd": "${workspaceFolder}",
       "console": "integratedTerminal",
-      "runtimeArgs": ["--import", "tsx"],
+      "runtimeArgs": ["--enable-source-maps", "--import", "tsx"],
       "args": [
         "${fileBasenameNoExtension}",
         "${input:selectInputFileRemember}"
