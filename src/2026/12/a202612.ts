@@ -87,7 +87,7 @@ export class a202612 extends AoCPuzzle {
 
                     if (_x>=0 && _y>=0 && _x<size && _y<size && grid[_y][_x] == '.') {
                         let newKey = `${_x},${_y}`;
-                        if (newKey == end) return steps+1;
+                        if (newKey == end) return steps;
                         if (!visited.has(newKey)) {
                             //console.log(`${steps.toString().padStart(2)}: Can move to ${newKey}`);
                             newFrontier.add(newKey);
@@ -147,7 +147,7 @@ export class a202612 extends AoCPuzzle {
         let dirKey = this.getDirKey(start, end);
         if (!room.steps[level][dirKey]) {
             // we know this is a recursive mode because all the mundane steps are filled in already
-            console.log(`Need to calculate level ${name} ${level} ${dirKey}`);
+            //console.log(`Need to calculate level ${name} ${level} ${dirKey}`);
             let startKey = this.getLocKeyFromDir(start, size)
             let [x,y] = startKey.split(',').map(Number);
             startKey += `;${start}`;
@@ -190,14 +190,16 @@ export class a202612 extends AoCPuzzle {
 
             let result = 999999999999999;
             let finalKey = '';
+            let finalDir = '';
             while (ph.size()) {
                 let {key, x, y, steps, dir} = ph.dequeue();
                 visited.add(key);
                 let n = room.cells[y][x];
-                console.log(`${steps.toString().padStart(5)}: Looking at ${key} = ${x},${y} (${n})`)
+                //console.log(`${steps.toString().padStart(5)}: Looking at ${key} = ${x},${y} (${n})`)
                 if (key.startsWith(endKey)) {
                     console.log(`Found ${endKey}: steps=${steps}`);
                     finalKey = key;
+                    finalDir = dir;
                     result = steps;
                     break;
                 }
@@ -208,7 +210,7 @@ export class a202612 extends AoCPuzzle {
             }
             
             if (finalKey) {
-                let steps = 0//this.getSteps(endName, level-1, finalKey.split(';')[0], end);
+                let steps = this.getSteps(endName, level-1, finalDir, end);
                 if (steps < 999999999999999) {
                     result += steps;
                     room.steps[level][dirKey] = result;
@@ -225,7 +227,7 @@ export class a202612 extends AoCPuzzle {
 
     _runStep(): boolean {
         let moreToDo = false;
-        let steps = this.getSteps('T', 2);
+        let steps = this.getSteps('T', 9);
 // 1: 40
 // 2: 222
 // 3: 1168
